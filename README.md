@@ -93,4 +93,4 @@ python forecast.py
 
 ## About Me
 
-I'm **Meital**. I manage a municipal security operations center (חמ\"ל) and build management and scheduling systems for businesses and local councils. I have a background in criminology and law enforcement. I'm studying Python, Data Analysis, Machine Learning and AI. This project comes from a real question I deal with at work: how many people do we need on each shift?
+I'm **Meital**. I manage a municipal security operations center (חמ"ל) and build management and scheduling systems for businesses and local councils. I have a background in criminology and law enforcement. I'm studying Python, Data Analysis, Machine Learning and AI. This project comes from a real question I deal with at work: how many people do we need on each shift?
